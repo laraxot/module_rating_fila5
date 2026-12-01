@@ -8,6 +8,7 @@ use Illuminate\Database\Eloquent\Collection;
 use Illuminate\Database\Eloquent\Model;
 use Modules\Rating\Enums\RuleEnum;
 use Modules\Xot\Contracts\HasRecursiveRelationshipsContract;
+use Spatie\SchemalessAttributes\SchemalessAttributes;
 
 /**
  * Il criterio di valutazione, visto da chi lo consuma.
@@ -50,6 +51,7 @@ use Modules\Xot\Contracts\HasRecursiveRelationshipsContract;
  * @property int|null $order_column
  * @property Collection<int, Model> $children
  * @property RuleEnum $rule
+ * @property SchemalessAttributes|null $extra_attributes `anno` e `type` del catalogo vivono qui, non in colonna
  */
 interface RatingContract extends HasRecursiveRelationshipsContract
 {

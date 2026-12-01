@@ -188,7 +188,7 @@ $distribution = Rating::where('rateable_type', Product::class)
 
 Vedi anche:
 - [README](README.md) - Panoramica
-- [PRD](prd.md) - Product requirements
+- [PRD](bmad/prd.md) - Product requirements
 - [Architecture Rules](architecture-rules.md) - Regole architetturali
 - [Best Practices](best-practices.md) - Pattern consolidati
 - [PHPStan Fixes](phpstan-fixes.md) - Conformità statica
@@ -210,3 +210,17 @@ Le cartelle di import grezzo (`raw/`, `root-*-files/`), immagini e log sono escl
 | [`llm-wiki/`](llm-wiki/index.md) | 6 |
 | [`roadmap/`](roadmap/README.md) | 7 |
 | [`wiki/`](wiki/index.md) | 24 |
+
+## Contenuto fuso da `index.md`
+
+# Documentation Index
+
+Modulo: Rating
+
+## File disponibili
+
+<!-- auto-generato: elencare i file .md presenti -->
+
+## ⚠️ Architectural Rules
+
+- **[No Http Controllers — Folio + Actions + Filament](../../../../docs/wiki/rules/no-controllers-rule.md)** — Absolute rule: Rating module must NOT use Http\Controllers. Rating HTTP endpoints use Folio + Actions. Admin uses Filament.
