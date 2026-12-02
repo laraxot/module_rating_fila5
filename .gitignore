@@ -78,6 +78,8 @@ docs/screenshots/
 # screenshot di comparazione visiva (artefatti locali)
 docs/project/visual-comparison/
 docs/visual-comparison/
+tests/coverage-*.*
+docs/screenshots/
 
 # fila5-guard: mai nel repo di un modulo/tema
 /node_modules/
@@ -112,3 +114,6 @@ docs/**/backup/
 docs/backups/
 docs/**/backups/
 .docs-archive/
+
+# Indice vettoriale locale (non versionare)
+ruvector.db

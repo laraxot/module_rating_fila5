@@ -7,7 +7,7 @@ qmd: "digest ceiling 100 phpstan-fixes"
 
 # Topic phpstan-fixes
 
-Sintesi automatica di 4 documenti (chiave `phpstan-fixes`).
+Sintesi automatica di 5 documenti (chiave `phpstan-fixes`).
 
 ## PHPStan Fixes - Modulo Rating
 
@@ -43,6 +43,40 @@ public $casts = [
  * Get the attributes that should be cast.
  *
  * @return array<string, string>
+
+## PHPStan Fixes - Modulo Rating
+
+_Fonte: `phpstan-fixes-.md`_
+
+# PHPStan Fixes - Modulo Rating
+
+**Data**: 2026-01-27  
+**Modulo**: Rating  
+**Status**: ✅ **COMPLETATO - 0 Errori**
+
+---
+
+## Correzioni Applicate
+
+### 1. Conversione `$casts` in `casts()` (Laravel 12+)
+
+**File**: `app/Models/Rating.php`
+
+**Prima**:
+```php
+public $casts = [
+    'extra_attributes' => SchemalessAttributes::class,
+    'rule' => RuleEnum::class,
+    'is_disabled' => 'boolean',
+    'is_readonly' => 'boolean',
+];
+```
+
+**Dopo**:
+```php
+/**
+ * Get the attributes that should be cast.
+ *
 
 ## phpstan-fixes-analysis
 
