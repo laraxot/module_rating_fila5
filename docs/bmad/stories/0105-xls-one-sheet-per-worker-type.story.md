@@ -42,3 +42,16 @@ Pest skip su 10.100.200.15. Story in **review** (export_xls done; export_xlsx ga
 `export_xls` su liste STI miste produce un foglio per type con
 `getXlsFields(..., type.type=…)`. Liste mono-type / senza colonna type:
 foglio unico invariato.
+
+## Regressione 2026-12-02: Interface "Maatwebsite\Excel\Concerns\Export" not found
+
+Il click su Esporta XLS in `progressioni/admin/schedas` (lista STI) andava in 500.
+`SheetsExport` implementava `Maatwebsite\Excel\Concerns\Export`, interfaccia che
+in maatwebsite/excel 3.1.70 non esiste. PHPStan non lo segnalava perche' il file
+non era mai stato caricato, e il test copriva solo `sheetsByColumn()`, mai `build()`.
+
+- Fix: `SheetsExport implements WithMultipleSheets` (unico contratto richiesto).
+- Guardia: nuovo caso Pest `builds a loadable multi-sheet export ...` che chiama
+  `build()` e istanzia la classe.
+- Verifica su 10.100.200.15: autoload + `instanceof WithMultipleSheets` ok,
+  PHPStan Export ok. Pest skip (host di produzione): da eseguire in sviluppo.
