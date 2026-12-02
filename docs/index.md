@@ -1,121 +1,70 @@
 ---
 title: "Rating Module"
 type: note
-qmd: "rating"
+tags: [rating, documentation, module]
+created: 2026-05-13
+updated: 2026-11-17
+qmd: "rating modulo documentazione voti polimorfici utenti aggregazioni filament multilingua phpstan"
+issues:
+  - "https://github.com/laraxot/platform/issues/272"
+discussions:
+  - "https://github.com/laraxot/platform/discussions/273"
 ---
+
 # Rating Module
 
-Sistema di valutazione e rating per la piattaforma con supporto per diverse entità e filtraggio avanzato.
+Sistema di valutazione polimorfico per entità diverse, con filtraggio e aggregazioni.
 
-## Overview
+## Funzionalità
 
-Il modulo **Rating** fornisce funzionalità di valutazione polimorfiche:
+- Rating numerici 1–5, commenti opzionali e modifica del voto esistente.
+- Relazioni polimorfiche, autore del voto e prevenzione dei duplicati.
+- Filtri, media, conteggi, distribuzione e trend.
+- Interfaccia admin Filament, responsive UI e traduzioni IT/EN.
+- Validazione del valore, autorizzazione, privacy/GDPR e indici su tipo/id/autore.
 
-- ⭐ **Rating System** - Valutazioni numeriche (1-5 stelle) su qualsiasi entità
-- 👥 **Gestione Utenti** - Tracking autore rating, prevenzione duplicati
-- 📊 **Aggregazioni** - Media voti, conteggi, trending
-- 🎨 **Interfaccia Filament** - Gestione admin con Filament 5.x
-- 🌐 **Multi-lingua** - Traduzioni IT/EN
-- ✅ **PHPStan Level 9** - Compliance statica completa
+## Architettura
 
-## Key Features
+Il modulo usa `XotBaseModel` e `XotBaseResource`, `HasRating`/`HasRatingContract` sui modelli rateable e Actions per lettura e aggregazione. Le relazioni principali sono `Rating`, `RatingMorph` e il pivot polimorfico; le risorse Filament gestiscono rating, filtri e aggregazioni.
 
-### Rating Management
-- Valutazioni numeriche (1-5 stelle)
-- Commenti opzionali per ogni voto
-- Relazioni polimorfiche (rate qualsiasi modello)
-- Prevenzione voti duplicati per utente
-- Update/modifica rating esistente
+Per i dettagli PHPStan e i contratti consultare:
 
-### Filtering & Analytics
-- Filtro per range voti (es. solo 4-5 stelle)
-- Ordinamento per rating, data, utenti attivi
-- Aggregazioni (media, conteggio, distribuzione)
-- Trend detection (rising products)
+- [PHPStan fixes](phpstan-fixes.md)
+- [Generic MorphToMany troubleshooting](wiki/troubleshooting/phpstan-generic-limitation-morphtomany.md)
+- [Best practices](best-practices.md)
+- [Architecture](architecture.md)
+- [Contracts](contracts/README.md)
+- [ADR](adr/README.md)
 
-### User Experience
-- Widget di rating visuale
-- Responsive design
-- Notifiche per nuovi rating
-- Rating history per utente
+## Moduli correlati
 
-## Architecture
+- [User](../../User/docs/)
+- [Activity](../../Activity/docs/)
+- [Notify](../../Notify/docs/)
+- [Xot](../../Xot/docs/)
+- Product, quando presente nell'applicazione.
 
-```
-Rating/
-├── app/
-│   ├── Models/
-│   │   ├── Rating.php
-│   │   └── RatingEnum.php
-│   ├── Actions/
-│   │   ├── CreateRatingAction.php
-│   │   └── UpdateRatingAction.php
-│   ├── Filament/
-│   │   ├── Resources/
-│   │   └── Pages/
-│   └── Events/
-├── database/
-│   ├── migrations/
-│   ├── factories/
-│   └── seeders/
-├── lang/
-│   ├── it/
-│   └── en/
-└── docs/
-```
+## Documentazione
 
-**Base Classes**: `XotBaseModel`, `XotBaseResource`
+- [README](README.md)
+- [BMAD](bmad/index.md)
+- [LLM Wiki](llm-wiki/index.md)
+- [Roadmap](roadmap/README.md)
+- [Wiki](wiki/index.md)
+- [Redundancy audit](redundancy-audit.md)
 
-## Core Components
+## Regole architetturali
 
-### Models
-- **Rating** - Modello principale per rating
-- **RatingEnum** - Valori numerici (1, 2, 3, 4, 5 stelle)
-- Relazioni polimorfiche (`rateable`)
-- Relation con User (autore del voto)
+- **No Http Controllers:** usare Folio + Actions per gli endpoint HTTP e Filament per l'admin.
+- Estendere le basi Xot, non Filament direttamente.
+- Non aggiungere `@phpstan-ignore` per nascondere errori; verificare con PHPStan max.
+- Test nel modulo e database di test dedicato; mai `RefreshDatabase`.
 
-### Filament Resources
-- **RatingResource** - Gestione admin rating
-- Filtri per entità, valore, autore
-- Bulk actions (approvazione, eliminazione)
-- Column per media e conteggio
+## Verifica rapida
 
-### Events
-- `RatingCreated` - Evento creazione rating
-- `RatingUpdated` - Evento aggiornamento rating
-- Trigger aggregazioni e cache invalidation
-
-## Implementation Guide
-
-### Quick Start
 ```bash
-# Abilitare il modulo
 php artisan module:enable Rating
-
-# Eseguire migrazioni
 php artisan migrate
-
-# Seeder dati esempio
-php artisan db:seed --class=RatingSeeder
-```
-
-### Creazione Rating
-```php
-$rating = Rating::create([
-    'user_id' => $user->id,
-    'rateable_type' => Product::class,
-    'rateable_id' => $product->id,
-    'rating' => 5,
-    'comment' => 'Ottimo prodotto!',
-]);
-
-// Oppure tramite action
-app(CreateRatingAction::class)->execute([
-    'user_id' => auth()->id(),
-    'rateable_type' => Product::class,
-    'rateable_id' => $product->id,
-    'rating' => 4,
-]);
 ```
 
 ### Query Aggregazioni

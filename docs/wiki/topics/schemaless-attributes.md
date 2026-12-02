@@ -7,7 +7,6 @@ qmd: "digest ceiling 100 schemaless-attributes"
 
 # Topic schemaless-attributes
 
-<<<<<<< .merge_file_bkqsSs
 Sintesi automatica di 5 documenti (chiave `schemaless-attributes`).
 
 ## Schemaless Attributes - Errori e Correzioni
@@ -78,9 +77,6 @@ Rating (Modules\Rating\Models\Rating)
 ## Setup Checklist
 
 ### 1. Model: Correct Cast
-=======
-Sintesi automatica di 3 documenti (chiave `schemaless-attributes`).
->>>>>>> .merge_file_hdw7oC
 
 ## Schemaless Attributes - Errori e Correzioni
 

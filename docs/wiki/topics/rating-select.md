@@ -137,11 +137,7 @@ se sceglie «altro» (option chiave **`''`**, placeholder Select = **`null`**) l
 
 [architecture/rating-select-altro-note.md](../architecture/rating-select-altro-note.md) ·
 [architecture/rating-select-altro-implementation-spec.md](../architecture/rating-select-altro-implementation-spec.md) ·
-<<<<<<< .merge_file_oy69xe
 [design](../../stories/rating-altro-option-conditional-textarea-design.story.md)
-=======
-[design](../../stories/0063-rating-altro-option-conditional-textarea-design.story.md)
->>>>>>> .merge_file_LMktr6
 
 **Anti-drift:** bozze che rivendicano `ALTRO_KEY = 'altro'` (stringa) sono superseded dal prompt
 utente (`docs/prompts/01.md`) e dai commenti GH più recenti su #57/#58.

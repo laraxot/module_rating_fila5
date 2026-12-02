@@ -7,11 +7,7 @@ qmd: "digest ceiling 100 phpstan-fixes"
 
 # Topic phpstan-fixes
 
-<<<<<<< .merge_file_2FAzjJ
 Sintesi automatica di 5 documenti (chiave `phpstan-fixes`).
-=======
-Sintesi automatica di 4 documenti (chiave `phpstan-fixes`).
->>>>>>> .merge_file_DZs8UH
 
 ## PHPStan Fixes - Modulo Rating
 
@@ -48,7 +44,6 @@ public $casts = [
  *
  * @return array<string, string>
 
-<<<<<<< .merge_file_2FAzjJ
 ## PHPStan Fixes - Modulo Rating
 
 _Fonte: `phpstan-fixes-.md`_
@@ -83,8 +78,6 @@ public $casts = [
  * Get the attributes that should be cast.
  *
 
-=======
->>>>>>> .merge_file_DZs8UH
 ## phpstan-fixes-analysis
 
 _Fonte: `phpstan-fixes-analysis.md`_
