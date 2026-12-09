@@ -14,7 +14,7 @@ qmd: "Rating ADR INDEX stato decisioni"
 | [0002](0002-rating-morph-options-and-votes-same-pivot.md) | accepted | Opzioni e voti nella stessa pivot `rating_morph`, distinti da `user_id` nullo |
 | [0003](0003-rating-host-export-includes-everything-compila-shows.md) | accepted | L'export di una lista di schede valutate contiene tutto quello che mostra /compila (catalogo unico `RatingData`, guardia automatica) |
 | [0004](0004-xls-one-sheet-per-worker-type.md) | accepted | Lista mista: target = un foglio Excel per `type` (anno×type); stopgap foglio unico + colonna type |
-| [rating-morph-model-type-dual-form-permanent](rating-morph-model-type-dual-form-permanent.md) | accepted | `model_type` alias+FQCN permanente: mai normalizzare, leggere via `ratings_by_id` |
+| [0006-rating-morph-model-type-dual-form-permanent](0006-rating-morph-model-type-dual-form-permanent.md) | accepted | `model_type` alias+FQCN permanente: mai normalizzare, leggere via `ratings_by_id` |
 
 Voci storiche senza file (non ancora scritte come ADR numerati): `rating-is-polymorphic`
 (accepted), `rating-is-domain-feedback` (proposed).

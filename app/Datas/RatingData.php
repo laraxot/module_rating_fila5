@@ -158,7 +158,7 @@ class RatingData extends Data
      * @param  class-string<BaseRating>  $ratingClass
      * @return array<string, string>
      *
-     * @see Modules/Rating/docs/adr/0003-xls-fields-grouped-by-type.md
+     * @see Modules/Rating/docs/adr/0005-xls-fields-grouped-by-type.md
      */
     public static function getXlsFieldsGroupedByType(int $anno, string $ratingClass): array
     {
