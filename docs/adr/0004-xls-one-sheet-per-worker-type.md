@@ -10,7 +10,7 @@ type: decision
 qmd: "ADR Rating 0004 export xls un foglio per tipo dipendente dip polizia WithMultipleSheets catalogo anno type"
 related:
   - ./0003-rating-host-export-includes-everything-compila-shows.md
-  - ./0003-xls-fields-grouped-by-type.md
+  - ./0005-xls-fields-grouped-by-type.md
   - ../../../Xot/docs/adr/0044-getxlsfields-mixed-contract.md
   - ../../../Xot/docs/adr/0045-xls-multi-sheet-by-column.md
   - ../../../IndennitaResponsabilita/docs/adr/0001-xls-export-includes-compila-evaluations.md
