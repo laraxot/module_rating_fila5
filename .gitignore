@@ -117,3 +117,4 @@ docs/**/backups/
 
 # Indice vettoriale locale (non versionare)
 ruvector.db
+tests/graphify-out/
