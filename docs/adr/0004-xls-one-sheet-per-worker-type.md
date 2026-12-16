@@ -14,11 +14,7 @@ related:
   - ../../../Xot/docs/adr/0044-getxlsfields-mixed-contract.md
   - ../../../Xot/docs/adr/0045-xls-multi-sheet-by-column.md
   - ../../../IndennitaResponsabilita/docs/adr/0001-xls-export-includes-compila-evaluations.md
-<<<<<<< HEAD
   - ../stories/0105-xls-one-sheet-per-worker-type.story.md
-=======
-  - ../bmad/stories/0105-xls-one-sheet-per-worker-type.story.md
->>>>>>> laraxot/dev
   - ../../../../../docs/wiki/memories/xls-one-sheet-per-worker-type.md
 ---
 

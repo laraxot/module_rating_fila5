@@ -9,13 +9,8 @@ tags: [adr, rating, export, xls, readonly, riuso]
 related:
   - ./0002-rating-morph-options-and-votes-same-pivot.md
   - ./0004-xls-one-sheet-per-worker-type.md
-<<<<<<< HEAD
   - ../../../IndennitaResponsabilita/docs/stories/0059-xls-export-valutazioni-importi.story.md
   - ../../../IndennitaResponsabilita/docs/stories/0098-xls-export-totali-sempre-guard.story.md
-=======
-  - ../../../IndennitaResponsabilita/docs/bmad/stories/0059-xls-export-valutazioni-importi.story.md
-  - ../../../IndennitaResponsabilita/docs/bmad/stories/0060-xls-export-totali-sempre-guard.story.md
->>>>>>> laraxot/dev
   - ../../../Xot/docs/adr/0042-export-filter-state-merge-parity.md
 qmd: "export xls rating host valutazioni totale importi readonly compila guardia riutilizzabile EveryRatingHostExportsItsRatingsTest RatingData catalogo"
 repository: https://github.com/provtv/base_ptv_fila5_mono

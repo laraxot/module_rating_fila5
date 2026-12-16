@@ -9,11 +9,7 @@ type: decision
 qmd: "ADR Rating 0007 extra_attributes SchemalessAttributes form sovrascrive cancella peso kind source_field converted_in BaseEditRating mutateFormDataBeforeSave rating 3 compila1 peso sparito"
 related:
   - ../../../Progressioni/docs/adr/0015-pesi-per-criterio-e-gruppo-posizioni.md
-<<<<<<< HEAD
   - ../../../Progressioni/docs/stories/0056-pesi-per-criterio-e-gruppo-posizioni.story.md
-=======
-  - ../../../Progressioni/docs/bmad/stories/0055-pesi-per-criterio-e-gruppo-posizioni.story.md
->>>>>>> laraxot/dev
 ---
 
 # Il form di un rating unisce `extra_attributes`, non li sostituisce

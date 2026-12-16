@@ -7,11 +7,7 @@ module: Rating
 qmd: "superseded ADR Rating 0003 getXlsFieldsGroupedByType deprecated getXlsFieldsForYear multi STI lista base Compila export"
 related:
   - ../../../IndennitaResponsabilita/docs/adr/0001-xls-export-includes-compila-evaluations.md
-<<<<<<< HEAD
   - ../stories/0103-xls-fields-grouped-by-type.story.md
-=======
-  - ../bmad/stories/0103-xls-fields-grouped-by-type.story.md
->>>>>>> laraxot/dev
   - ./0003-rating-host-export-includes-everything-compila-shows.md
 superseded_by: 0003-rating-host-export-includes-everything-compila-shows.md
 ---
