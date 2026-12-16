@@ -178,7 +178,7 @@ Remaining 160+ errors primariamente in test files (trait.unused, property.notFou
 
 ## Run 4 swarm-rating (2026-10-06): 6 errori su 6 risolti
 
-Claim: agente `swarm-rating`, lock su 3 file + questa story. Related: `../../../../Xot/docs/bmad/stories/phpstan-modules-level10.story.md`.
+Claim: agente `swarm-rating`, lock su 3 file + questa story. Related: `../../../Xot/docs/stories/0437-phpstan-modules-level10.story.md`.
 
 ### Correzione alla verifica precedente
 Il `@property-read MorphToMany<BaseRating> $ratings` aggiunto al trait in `2a233cbdc9` **mentiva**: `$host->ratings` e' la collection caricata, `MorphToMany` e' `$host->ratings()`. Spegneva un errore e ne creava due (`keyBy()` e `unique()` su una relazione), visibili solo in contesto di classe host.

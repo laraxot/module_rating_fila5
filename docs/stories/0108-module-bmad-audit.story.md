@@ -32,7 +32,7 @@ Scelta: **implementare**, perché i driver sopra.
 
 - [x] Inventario source-first misurato (2026-11-16) in [audits/rating-audit.md](../audits/rating-audit.md).
 - [x] Finding P0/P1/P2 con `path:line`: 0 / 2 / 7.
-- [x] Pack docs allineato: [audit](../audit.md), [epics](../epics.md), [decision-log](../decision-log.md), [architecture](../architecture.md), [ECC](../../ecc/rating-ecc-audit.md).
+- [x] Pack docs allineato: [audit](../audit.md), [epics](../epics.md), [decision-log](../decision-log.md), [architecture](../architecture.md), [ECC](../ecc/rating-ecc-audit.md).
 - [x] PHPStan `Modules/Rating`: 0 errori (level max).
 - [ ] Pest modulo eseguito: **bloccato** (run completo timeout 420 s; singolo test >150 s a 1% CPU; `10.100.200.53:3306` irraggiungibile).
 - [ ] P1 chiusi con regressione (Epic A in [epics](../epics.md)): migration additiva con unique e morphMap.

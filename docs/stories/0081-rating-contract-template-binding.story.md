@@ -11,7 +11,7 @@ updated: 2026-11-04
 tags: [phpstan, generics, eloquent, contract]
 qmd: "RatingContract HasRecursiveRelationshipsContract TModel generics missingType PHPStan"
 references:
-  - "../../../app/Models/Contracts/RatingContract.php"
+  - "../../app/Models/Contracts/RatingContract.php"
   - "../../../../Xot/docs/bmad/stories/global-phpstan-remediation.story.md"
 ---
 # Specificare il template del contratto Rating

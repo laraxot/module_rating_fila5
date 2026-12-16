@@ -7,7 +7,7 @@ module: Rating
 qmd: "xls export type colonna non prefisso intestazioni dip polizia colonne fuse stessa etichetta path alternativi CollectionExport"
 repository: https://github.com/provtv/base_ptv_fila5_mono
 related:
-  - ../../adr/0003-rating-host-export-includes-everything-compila-shows.md
+  - ../adr/0003-rating-host-export-includes-everything-compila-shows.md
   - ../../../IndennitaResponsabilita/docs/adr/0001-xls-export-includes-compila-evaluations.md
   - ../../../Ptv/docs/adr/0007-getxlsfields-is-the-scheda-export-contract.md
 ---

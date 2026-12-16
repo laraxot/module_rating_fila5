@@ -11,9 +11,9 @@ related:
   - ./0069-phpstan-fix-rating.story.md
   - ../../stories/audit-qualita.story.md
   - ../../redundancy-report.md
-  - ../../../tests/Fixtures/RatingsHostStub.php
-  - ../../../tests/Unit/StatsOverviewWidgetTest.php
-  - ../../../tests/Unit/RatingFilamentRelationManagerTest.php
+  - ../../tests/Fixtures/RatingsHostStub.php
+  - ../../tests/Unit/StatsOverviewWidgetTest.php
+  - ../../tests/Unit/RatingFilamentRelationManagerTest.php
 ---
 # PHPStan Rating: 16 errori in 3 file di test
 

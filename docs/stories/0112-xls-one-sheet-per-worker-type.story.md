@@ -6,8 +6,8 @@ date: 2026-11-25
 module: Rating
 qmd: "story 0105 xls one sheet per worker type WithMultipleSheets getXlsFieldsForYear"
 related:
-  - ../../adr/0004-xls-one-sheet-per-worker-type.md
-  - ../../adr/0003-rating-host-export-includes-everything-compila-shows.md
+  - ../adr/0004-xls-one-sheet-per-worker-type.md
+  - ../adr/0003-rating-host-export-includes-everything-compila-shows.md
   - ../../../Xot/docs/adr/0044-getxlsfields-mixed-contract.md
   - ../../../Xot/docs/adr/0045-xls-multi-sheet-by-column.md
 ---

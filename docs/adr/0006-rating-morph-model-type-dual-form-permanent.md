@@ -10,7 +10,7 @@ decision-makers:
 module: Rating
 tags: [adr, rating, pivot, rating_morph, morph-map, multi-tenant]
 related:
-  - ../bmad/stories/0085-rating-morphs-sti-parent-fqcn.story.md
+  - ../stories/0085-rating-morphs-sti-parent-fqcn.story.md
   - ../../../IndennitaResponsabilita/docs/stories/0060-rating-morph-type-fqcn-alias.story.md
   - ../../../IndennitaResponsabilita/docs/adr/0001-xls-export-includes-compila-evaluations.md
   - ./0002-rating-morph-options-and-votes-same-pivot.md

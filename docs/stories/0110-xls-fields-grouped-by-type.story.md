@@ -5,8 +5,8 @@ date: 2026-11-25
 module: Rating
 qmd: "bmad story getXlsFieldsGroupedByType multi type STI export Compila"
 related:
-  - ../../adr/0003-xls-fields-grouped-by-type.md
-  - ../../../IndennitaResponsabilita/docs/bmad/stories/0059-xls-export-valutazioni-importi.story.md
+  - ../adr/0003-xls-fields-grouped-by-type.md
+  - ../../../IndennitaResponsabilita/docs/stories/0101-xls-export-valutazioni-importi.story.md
 ---
 
 # getXlsFieldsGroupedByType

@@ -6,9 +6,9 @@ date: 2026-11-25
 module: Rating
 qmd: "xls export label senza dip polizia prefisso type colonna riga criteriaToXlsFieldsByType"
 related:
-  - ../../adr/0003-rating-host-export-includes-everything-compila-shows.md
+  - ../adr/0003-rating-host-export-includes-everything-compila-shows.md
   - ../../../IndennitaResponsabilita/docs/adr/0001-xls-export-includes-compila-evaluations.md
-  - ../../../IndennitaResponsabilita/docs/bmad/stories/0061-xls-export-semantica-colonne.story.md
+  - ../../../IndennitaResponsabilita/docs/stories/0104-xls-export-semantica-colonne.story.md
 ---
 
 # XLS: niente prefisso `tipo -` sulle label
