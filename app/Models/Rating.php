@@ -83,7 +83,5 @@ use Spatie\SchemalessAttributes\SchemalessAttributes;
  */
 class Rating extends BaseRating
 {
-    // DRY: casts(), $fillable, scopeWithExtraAttributes(), linkedTo(), registerMediaConversions()
-    // sono tutti ereditati da BaseRating.
-    // @see Modules/Rating/docs/schemaless-attributes-errors.md
+    // ...
 }
