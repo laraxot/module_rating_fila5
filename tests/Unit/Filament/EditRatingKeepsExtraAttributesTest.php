@@ -29,7 +29,10 @@ it('unisce extra_attributes del form a quelli salvati', function (): void {
         ]),
     ]);
 
-    $page = new class extends BaseEditRating {};
+    $page = new class extends BaseEditRating
+    {
+        // ...
+    };
     $page->record = $rating;
 
     $method = new ReflectionMethod($page, 'mutateFormDataBeforeSave');
