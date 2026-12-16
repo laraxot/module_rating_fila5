@@ -17,4 +17,7 @@ use Modules\Rating\Tests\Fixtures\RatingsHostStub;
  *
  * @see Modules/Rating/docs/testing-and-coverage.md
  */
-class RatingsHost extends RatingsHostStub {}
+class RatingsHost extends RatingsHostStub
+{
+    // ...
+}

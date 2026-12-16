@@ -347,7 +347,9 @@ describe('HasRatingsTrait — opzione "altro" (Rating/5.99 + 5.147 Fieldset)', f
                 return $component instanceof Fieldset ? $component->label('Ruolo') : $component;
             }
 
-            public function recalculateRatingFields(Set $set, Get $get, Collection $readonlyRatings): void {}
+            public function recalculateRatingFields(Set $set, Get $get, Collection $readonlyRatings): void
+            {
+            }
         };
 
         $host = new RatingsHostStub;

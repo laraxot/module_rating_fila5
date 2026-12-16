@@ -14,4 +14,7 @@ use Modules\Rating\Models\Rating as ModuleRating;
  *
  * @see Modules/Rating/docs/testing-and-coverage.md
  */
-class Rating extends ModuleRating {}
+class Rating extends ModuleRating
+{
+    // ...
+}

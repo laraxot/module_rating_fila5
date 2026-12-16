@@ -87,4 +87,7 @@ use Modules\Xot\Contracts\UserContract;
  *
  * @mixin Eloquent
  */
-class RatingMorph extends BaseRatingMorph {}
+class RatingMorph extends BaseRatingMorph
+{
+    // ...
+}

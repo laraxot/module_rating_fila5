@@ -13,4 +13,7 @@ use Modules\Rating\Models\RatingMorph as ModuleRatingMorph;
  *
  * @see Modules/Rating/docs/testing-and-coverage.md
  */
-class RatingMorph extends ModuleRatingMorph {}
+class RatingMorph extends ModuleRatingMorph
+{
+    // ...
+}
