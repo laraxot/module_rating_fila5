@@ -11,8 +11,6 @@ use Spatie\LaravelData\Data;
 
 /**
  * DTO del pivot rating_morph – il voto effettivo di un criterio su un modello.
- *
- * @see laravel/Modules/Rating/docs/stories/ratings-column-section-filter.story.md
  */
 class RatingMorphData extends Data
 {

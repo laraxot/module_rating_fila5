@@ -13,14 +13,14 @@ use Modules\Rating\Models\RatingMorph;
 /**
  * @phpstan-require-extends Model
  *
- * @see Modules/Rating/docs/architecture.md
+ * @see ARCHITECTURE.md
  */
 trait HasRating
 {
     /**
      * @phpstan-return MorphToMany<Rating, $this, MorphPivot, 'pivot'>
      *
-     * @see Modules/Rating/docs/architecture.md
+     * @see ARCHITECTURE.md
      */
     public function ratings(): MorphToMany
     {
@@ -60,7 +60,7 @@ trait HasRating
     /**
      * @return array<int, non-empty-array<string, mixed>>
      *
-     * @see Modules/Rating/docs/architecture.md
+     * @see ARCHITECTURE.md
      */
     public function getArrayRatingsWithImage(): array
     {

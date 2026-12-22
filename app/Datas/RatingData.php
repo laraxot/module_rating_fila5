@@ -34,7 +34,7 @@ use Webmozart\Assert\Assert;
  * la deserializzazione del job, senza il frame originale del Resource.
  * Canon: `docs/bmad/stories/5.234-ratingdata-ratingclass-required-revert-backtrace.story.md`.
  *
- * @see Modules/Rating/docs/wiki/rules/rating-contract-over-baserating.md
+ * @see bashscripts/ai/wiki/skills-on-demand/rating-contract-over-baserating.md
  */
 class RatingData extends Data
 {
@@ -72,7 +72,7 @@ class RatingData extends Data
      * Percorso `data_get` del campo pivot di un rating sull'host
      * (es. `ratings_by_id.52.pivot.value`).
      *
-     * @see Modules/Rating/docs/wiki/rules/rating-contract-over-baserating.md
+     * @see bashscripts/ai/wiki/skills-on-demand/rating-contract-over-baserating.md
      */
     public static function ratingValuePath(RatingContract $rating, string $field = 'value'): string
     {
@@ -98,7 +98,7 @@ class RatingData extends Data
      * per compatibilita: ogni chiamata esistente continua a puntare li; `'note'` e' la
      * sola altra colonna pivot generata oggi (vedi `buildRatingComponent()` nel trait).
      *
-     * @see Modules/Rating/docs/wiki/rules/rating-contract-over-baserating.md
+     * @see bashscripts/ai/wiki/skills-on-demand/rating-contract-over-baserating.md
      */
     public static function ratingFieldName(RatingContract $rating, string $pivotColumn = 'value'): string
     {
@@ -116,7 +116,7 @@ class RatingData extends Data
      * qui e non in `HasRatingsTrait` (trait per gli host, non per l'entità rating).
      * Canon: `docs/bmad/architecture/rating-entity-helpers-home-in-ratingdata.md`.
      *
-     * @see Modules/Rating/docs/wiki/rules/rating-contract-over-baserating.md
+     * @see bashscripts/ai/wiki/skills-on-demand/rating-contract-over-baserating.md
      */
     public static function formFieldLabel(RatingContract $rating): string
     {
@@ -221,7 +221,7 @@ class RatingData extends Data
      * @param  iterable<int, RatingContract>  $ratings
      * @return array<string, string>
      *
-     * @see Modules/Rating/docs/wiki/rules/rating-contract-over-baserating.md
+     * @see bashscripts/ai/wiki/skills-on-demand/rating-contract-over-baserating.md
      */
     public static function criteriaToXlsFields(iterable $ratings): array
     {

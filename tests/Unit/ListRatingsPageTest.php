@@ -48,7 +48,7 @@ test('the column set lives in RatingsTable', function (): void {
  * `RatingResource::getTableClass()` sceglie): gli hook `getTable*()` di `XotBaseListRecords`
  * restituiscono `[]` per contratto, e invocarli sulla pagina misurava il posto sbagliato.
  *
- * @see Modules/Rating/docs/filament-table-architecture.md
+ * @see Modules/Lang/docs/filament-table-architecture.md
  */
 test('defines default empty filters and header actions', function (): void {
     Assert::assertSame(RatingsTable::class, RatingResource::getTableClass());

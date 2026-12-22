@@ -36,7 +36,7 @@ test('BetTableAction configura label e schema modale', function (): void {
  * `BaseRatingsTableStub` dichiara la sua Resource (`getResource()`): fuori da `{Resource}\Tables\`
  * l'asserzione di `XotBaseResourceTable` fallisce, ed e' giusto che fallisca.
  *
- * @see Modules/Rating/docs/filament-table-architecture.md
+ * @see Modules/Lang/docs/filament-table-architecture.md
  */
 test('BaseRatingsTable espone colonne filtri e azioni attese', function (): void {
     $tabella = new BaseRatingsTableStub;
@@ -84,7 +84,7 @@ test('EditRating espone DeleteAction in header', function (): void {
  * la costruisce la Resource via `getTableClass()`, come fa Filament in `makeTable()`.
  * Le colonne sono quelle di `rating_morph`: `ratingable_*` non esistono nello schema.
  *
- * @see Modules/Rating/docs/filament-table-architecture.md
+ * @see Modules/Lang/docs/filament-table-architecture.md
  */
 test('ListRatingMorphs dichiara colonne e create action', function (): void {
     $page = new ListRatingMorphs;

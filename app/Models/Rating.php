@@ -22,7 +22,6 @@ use Spatie\SchemalessAttributes\SchemalessAttributes;
  *
  * @see BaseRating
  * @see https://github.com/spatie/laravel-schemaless-attributes
- * @see /Modules/Rating/docs/schemaless-attributes-errors.md
  *
  * @property SchemalessAttributes $extra_attributes
  * @property RuleEnum $rule

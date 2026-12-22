@@ -31,8 +31,6 @@ use Modules\Xot\Filament\Tables\Columns\XotBaseTextColumn;
  *    `SUM` non ne soffre (le copie sono NULL), `COUNT(*)` sì: direbbe «45 criteri»
  *    dove sono 9, con il totale giusto accanto.
  * 3. Gli aggregati stanno in query: nessuna query per riga.
- *
- * @see laravel/Modules/Rating/docs/stories/ratings-column-section-filter.story.md
  */
 class RatingsColumn extends XotBaseTextColumn
 {

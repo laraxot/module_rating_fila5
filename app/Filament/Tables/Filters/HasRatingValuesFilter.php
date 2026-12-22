@@ -23,8 +23,6 @@ use Modules\Xot\Filament\Tables\Filters\XotBaseTernaryFilter;
  *
  * Componente riutilizzabile: sa da sé su quali tabelle ha senso mostrarsi e da
  * quale tabella pivot leggere. Chi lo compone scrive una riga.
- *
- * @see docs/wiki/rules/filament-reusable-component-owns-visibility.md
  */
 class HasRatingValuesFilter extends XotBaseTernaryFilter
 {

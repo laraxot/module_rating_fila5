@@ -31,8 +31,6 @@ require_once __DIR__.'/../Fixtures/RatingsHostStub.php';
  * Le relazioni (`myRatings`, `ratingObjectives`, `syncRatingsWhere`) usano `RatingsHost`, che vive in
  * `Tests\Fixtures\Models\`: `Rating::getClassName()` risolve il Rating del modulo del chiamante e senza
  * `Models\` nel namespace lancia RuntimeException (voluto, story 5.90).
- *
- * @see Modules/Rating/docs/testing-and-coverage.md
  */
 
 afterEach(function (): void {

@@ -22,8 +22,6 @@ afterEach(function (): void {
  * Livewire riempie al mount, e `table()` la legge (`getModelClass()` -> `getRelationship()`).
  * Qui si assegna l'owner come farebbe il mount, con un host che risolve `ratings()`.
  *
- * @see Modules/Rating/docs/testing-and-coverage.md
- *
  * @return list<string>
  */
 function ratingRelationManagerColumnNames(RatingsRelationManager $manager): array

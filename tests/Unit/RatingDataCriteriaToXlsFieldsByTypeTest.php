@@ -18,8 +18,6 @@ uses(TestCase::class);
  * Caso sorgente: lista parent STI (dip/polizia/... insieme). I path restano
  * distinti per rating.id; le label sono i titoli Compila **senza** prefisso tipo
  * (il type e' colonna della riga host). Prefissare era un errore di modello.
- *
- * @see Modules/Rating/docs/adr/0001-xls-rating-columns-by-year-and-type.md
  */
 function ratingWithType(int $id, string $txt, ?string $type): Rating
 {

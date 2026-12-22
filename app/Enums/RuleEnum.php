@@ -21,8 +21,7 @@ use Modules\Xot\Traits\EnumTrait;
  * (5, 6, 4, 4, 6 — somma 25). Un contratto successivo puo' cambiarli: se i tetti diventano
  * piu' di questi, il posto giusto non e' un caso in piu' qui ma un dato del criterio.
  *
- * @see ../../../IndennitaResponsabilita/docs/stories/8.22.ruleenum-zerosix-zerofour-per-art-17.story.md
- * @see ../../docs/stories/8.17.tetto-criterio-come-dato-non-enum.story.md
+ * @see Modules/IndennitaResponsabilita/docs/stories/0081-ruleenum-zerosix-zerofour-per-art-17.story.md
  */
 enum RuleEnum: string implements HasLabel
 {

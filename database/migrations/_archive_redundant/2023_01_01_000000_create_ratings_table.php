@@ -46,7 +46,6 @@ return new class extends XotBaseMigration
                 if (! $this->hasColumn('txt')) {
                     $table->string('txt')->nullable();
                 }
-                // @see Modules/Rating/docs/schemaless-attributes-errors.md
                 if (! $this->hasColumn('extra_attributes')) {
                     $table->schemalessAttributes('extra_attributes');
                 }
