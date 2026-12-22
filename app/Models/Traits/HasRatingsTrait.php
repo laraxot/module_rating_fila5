@@ -43,6 +43,8 @@ use Webmozart\Assert\Assert;
  * @template TModel of Model
  *
  * @phpstan-require-extends Model
+ *
+ * @contract docs/contracts/has-ratings-trait.md
  */
 trait HasRatingsTrait
 {
