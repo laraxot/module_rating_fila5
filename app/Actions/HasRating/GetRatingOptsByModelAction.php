@@ -8,9 +8,7 @@ use Modules\Rating\Models\Contracts\HasRatingContract;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
- * @see docs/contracts/get-rating-opts-by-model-action.md
- *
- * @contract docs/contracts/get-rating-opts-by-model-action.md
+ * Elenca i criteri (opzioni di voto) associati a un modello, cioè le righe pivot senza votante.
  */
 class GetRatingOptsByModelAction
 {

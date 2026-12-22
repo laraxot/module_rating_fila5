@@ -16,8 +16,9 @@ use Modules\Rating\Models\Rating;
 
 /**
  * Trait RatingTrait.
+ *
+ * @phpstan-ignore trait.unused (API del modulo Rating: relazioni e helper per modelli valutabili. Nessun consumer in questo repo, riusato in altri progetti Laraxot. Si rimuove solo se il trait viene ritirato.)
  */
-/** @phpstan-ignore trait.unused */
 trait RatingTrait
 {
     /**

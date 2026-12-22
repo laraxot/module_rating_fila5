@@ -8,9 +8,7 @@ use Modules\Rating\Models\Contracts\HasRatingContract;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
- * @see docs/contracts/get-sum-by-model-rating-id-action.md
- *
- * @contract docs/contracts/get-sum-by-model-rating-id-action.md
+ * Somma i voti ricevuti da un modello valutabile.
  */
 class GetSumByModelRatingIdAction
 {
