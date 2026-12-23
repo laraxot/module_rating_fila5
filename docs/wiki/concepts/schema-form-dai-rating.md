@@ -174,6 +174,6 @@ in perdita.
 
 ## Collegamenti
 
-- [Workflow: estrarre uno schema Filament condiviso](../../workflows/estrarre-uno-schema-filament-condiviso.md)
+- [Workflow: estrarre uno schema Filament condiviso](../reference/raccolta-interfaccia.md#estrarre-uno-schema-filament-condiviso-d0704f19b0)
 - [18.49: i campi calcolati si riconoscono dal titolo](../../../../IndennitaResponsabilita/docs/stories/18.49.campi-calcolati-riconosciuti-dal-titolo.story.md)
-- [5.90: resolveRatingClass e il meccanismo della piattaforma](../../stories/5.90.resolve-rating-class-guardia-e-rationale.story.md)
+- [5.90: resolveRatingClass e il meccanismo della piattaforma](../reference/raccolta-storie-e-requisiti-parte-m.md#5-90-resolve-rating-class-guardia-e-rationale-story-ff85df99eb)

@@ -19,20 +19,20 @@ Indice operativo: `00-INDEX.md` e' stato rimosso il 2026-10-22 (commit c74fdcb);
 
 ## Lavoro attivo (BMAD)
 
-→ **[bmad/README.md](bmad/README.md)**: Select «altro» + note (`''` / placeholder `null` / `selectIsOther`).
+→ **[bmad/README.md](wiki/reference/raccolta-storie-e-requisiti.md#readme-5ed3023f34)**: Select «altro» + note (`''` / placeholder `null` / `selectIsOther`).
 
 | Pack | Link |
 |------|------|
-| Architecture | [bmad/architecture/rating-select-altro-note.md](bmad/architecture/rating-select-altro-note.md) |
-| Spec codice | [bmad/architecture/rating-select-altro-implementation-spec.md](bmad/architecture/rating-select-altro-implementation-spec.md) |
-| Story 5.99 | [bmad/stories/5.99-select-altro-note-obbligatoria.story.md](bmad/stories/5.99-select-altro-note-obbligatoria.story.md) |
-| Story 5.141 D-8 | [bmad/stories/5.141-has-rating-values-filter-note.story.md](bmad/stories/5.141-has-rating-values-filter-note.story.md) |
-| Design | [stories/rating-altro-option-conditional-textarea-design.story.md](stories/rating-altro-option-conditional-textarea-design.story.md) |
+| Architecture | [bmad/architecture/rating-select-altro-note.md](wiki/reference/raccolta-storie-e-requisiti-parte-a.md#rating-select-altro-note-bbde84c7e6) |
+| Spec codice | [bmad/architecture/rating-select-altro-implementation-spec.md](wiki/reference/raccolta-storie-e-requisiti-parte-a.md#rating-select-altro-implementation-spec-5700e893c2) |
+| Story 5.99 | [bmad/stories/5.99-select-altro-note-obbligatoria.story.md](wiki/reference/raccolta-storie-e-requisiti-parte-g.md#5-99-select-altro-note-obbligatoria-story-c52a5ff237) |
+| Story 5.141 D-8 | [bmad/stories/5.141-has-rating-values-filter-note.story.md](wiki/reference/raccolta-storie-e-requisiti-parte-e.md#5-141-has-rating-values-filter-note-story-62bec287b0) |
+| Design | [stories/rating-altro-option-conditional-textarea-design.story.md](wiki/reference/raccolta-storie-e-requisiti-parte-m.md#rating-altro-option-conditional-textarea-design-story-edd6eadc06) |
 
 ## Altri hub
 
 - [README.md](README.md)
-- [architecture.md](architecture.md)
+- [architecture.md](wiki/reference/raccolta-architettura.md#architecture-4e03c430fc)
 - [criteri-a-scelta-multipla.md](criteri-a-scelta-multipla.md)
 - [wiki/](wiki/)
 

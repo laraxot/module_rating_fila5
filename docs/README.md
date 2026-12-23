@@ -24,7 +24,7 @@ Ogni affermazione dell'ingresso e' stata confrontata con il codice il 2026-10-14
 
 - Namespace `Modules\Rating`, alias `rating`, repository git separato.
 - Provider in `module.json`: `RatingServiceProvider` e `Providers\Filament\AdminPanelProvider`; il primo e' anche in `laravel/config/app.php`. Modulo `true` in `laravel/modules_statuses.json` e nello stato del tenant Fixcity.
-- Indice operativo: [00-INDEX.md](./00-index.md). Architettura del modulo: [ARCHITECTURE.md](../ARCHITECTURE.md) e [architecture.md](./architecture.md).
+- Indice operativo: [00-INDEX.md](./00-index.md). Architettura del modulo: [ARCHITECTURE.md](../ARCHITECTURE.md) e [architecture.md](wiki/reference/raccolta-architettura.md#architecture-4e03c430fc).
 
 ## Cosa contiene davvero
 
@@ -68,15 +68,15 @@ DB_DATABASE_LIMESURVEY= bash ../bashscripts/tools/pest-scratch-db.sh Modules/Rat
 
 | Area | Path |
 |------|------|
-| **BMAD attivo** (Select «altro» + note) | [bmad/README.md](bmad/README.md) |
-| Architecture / index generici | [architecture.md](architecture.md) · [index.md](index.md) |
-| Design Select+Textarea | [stories/rating-altro-option-conditional-textarea-design.story.md](stories/rating-altro-option-conditional-textarea-design.story.md) |
+| **BMAD attivo** (Select «altro» + note) | [bmad/README.md](wiki/reference/raccolta-storie-e-requisiti.md#readme-5ed3023f34) |
+| Architecture / index generici | [architecture.md](wiki/reference/raccolta-architettura.md#architecture-4e03c430fc) · [index.md](index.md) |
+| Design Select+Textarea | [stories/rating-altro-option-conditional-textarea-design.story.md](wiki/reference/raccolta-storie-e-requisiti-parte-m.md#rating-altro-option-conditional-textarea-design-story-edd6eadc06) |
 | Criteri a scelta | [criteri-a-scelta-multipla.md](criteri-a-scelta-multipla.md) |
 
 ## Canon UI (2026-09-16): una riga
 
 Con figli: **Select + Textarea** sempre; option «altro» = `''`; placeholder = `null`;
-`note` required solo se `selectIsOther === ''`. Dettaglio: [bmad/](bmad/README.md).
+`note` required solo se `selectIsOther === ''`. Dettaglio: [bmad/](wiki/reference/raccolta-storie-e-requisiti.md#readme-5ed3023f34).
 
 ## GitHub (pack attuale)
 
@@ -93,8 +93,8 @@ Preferire sempre `docs/bmad/` per lavoro in corso; bozze in `docs/stories/` con
 
 ## Documentation
 
-- [On-Demand Pattern](./on-demand-pattern.md): Pattern per caricamento efficiente
-- [QMD Setup](./qmd-setup.md): Configurazione ricerca locale
-- [Performance](./performance-optimization.md): Metriche e best practice
-- [Project Structure](./project-structure.md): Directory layout
-- [Conflict Resolution](./conflict-resolution.md)
+- [On-Demand Pattern](wiki/reference/raccolta-architettura.md#on-demand-pattern-1df90351a0): Pattern per caricamento efficiente
+- [QMD Setup](wiki/reference/raccolta-strumenti.md#qmd-setup-aae4857211): Configurazione ricerca locale
+- [Performance](wiki/reference/raccolta-interfaccia.md#performance-optimization-8c37e64ed5): Metriche e best practice
+- [Project Structure](wiki/reference/raccolta-funzionalita-parte-a.md#project-structure-a57cabbf6c): Directory layout
+- [Conflict Resolution](wiki/reference/raccolta-diagnostica.md#conflict-resolution-a4141ba3a2)

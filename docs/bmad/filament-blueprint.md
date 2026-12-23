@@ -42,4 +42,4 @@ cross-tenant per comodita admin.
 ## Related
 
 - Planning: [bmad-planning.md](../bmad-planning.md)
-- Brainstorming: [bmad-brainstorming.md](../bmad-brainstorming.md)
+- Brainstorming: [bmad-brainstorming.md](../wiki/reference/raccolta-storie-e-requisiti-parte-j.md#bmad-brainstorming-e796c49dcf)

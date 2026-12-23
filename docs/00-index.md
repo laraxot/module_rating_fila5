@@ -44,8 +44,8 @@ status: stale
 
 - [Criteri a scelta: opzioni in JSON, figli del criterio, o altro](criteri-a-scelta-multipla.md)
 
-- [Il tipo di campo di un criterio: intero, decimale, select, radio, testo libero](tipo-di-campo-del-criterio.md)
+- [Il tipo di campo di un criterio: intero, decimale, select, radio, testo libero](wiki/reference/raccolta-funzionalita-parte-a.md#tipo-di-campo-del-criterio-43c5673aae)
 
 ## Cosa manca per completare
 
-[completion-status.md](./completion-status.md): indicatori misurati, problemi noti e story aperte (2026-10-28).
+[completion-status.md](wiki/reference/raccolta-funzionalita.md#completion-status-0650aa3402): indicatori misurati, problemi noti e story aperte (2026-10-28).

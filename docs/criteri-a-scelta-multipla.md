@@ -256,7 +256,7 @@ non rompe nulla il primo giorno e falsifica ogni somma da li' in avanti.
   `ptv_lara`, e la classe `RatingMorphData` la dichiara `decimal(10,3)` in creazione e
   `integer` in aggiornamento: quattro dichiarazioni per una colonna sola. Dove stiamo
   lavorando, qualunque cosa ci si metta viene letta come intero da chi somma. Vedi
-  [tipo-di-campo-del-criterio.md](tipo-di-campo-del-criterio.md).
+  [tipo-di-campo-del-criterio.md](wiki/reference/raccolta-funzionalita-parte-a.md#tipo-di-campo-del-criterio-43c5673aae).
 
 ## Cosa non fare
 

@@ -81,7 +81,7 @@ Percorsi coinvolti:
 
 ## Coverage
 
-La misura sta in [`coverage.md`](./coverage.md), che va aggiornato a ogni run e non
+La misura sta in [`coverage.md`](wiki/reference/raccolta-verifiche.md#coverage-24dc28a0db), che va aggiornato a ogni run e non
 sostituito.
 
 ## Cosa questa misura non vede
