@@ -1,7 +1,7 @@
 {
     "name": "Rating",
     "alias": "rating",
-    "description": "",
+    "description": "Valutazioni e recensioni con criteri configurabili e gestione Filament",
     "keywords": [],
     "priority": 0,
     "providers": [
@@ -10,5 +10,9 @@
     ],
     "aliases": [],
     "files": [],
-    "requires": []
+    "requires": [
+        "Xot",
+        "Media"
+    ],
+    "phpVersion": "^8.3"
 }

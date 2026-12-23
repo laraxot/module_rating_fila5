@@ -2,6 +2,7 @@
 
 declare(strict_types=1);
 
+use Modules\Rating\Filament\Resources\RatingResource;
 use Modules\Rating\Filament\Resources\RatingResource\Pages\BaseListRatings;
 use Modules\Rating\Filament\Resources\RatingResource\Pages\ListRatings;
 use Modules\Rating\Filament\Resources\RatingResource\Tables\RatingsTable;
@@ -47,6 +48,7 @@ test('the list page offers create; the table class has no default filters', func
     /** @var array<string, mixed> $headerActions */
     $headerActions = $headerMethod->invoke(new ListRatings);
 
+    Assert::assertSame(RatingsTable::class, RatingResource::getTableClass());
     Assert::assertSame([], (new RatingsTable)->getTableFilters());
     Assert::assertArrayHasKey('create', $headerActions);
 });
