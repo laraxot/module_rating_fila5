@@ -9,8 +9,7 @@ track: quality/i18n
 priority: P2
 created: 2026-09-29
 updated: 2026-09-29
-related:
-  - ../../../../../docs/wiki/i18n-navigation-translations.md
+related: []
 issues: []
 discussions: []
 tags: [docs, rating, bmad]

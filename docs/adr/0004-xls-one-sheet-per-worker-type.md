@@ -12,7 +12,7 @@ related:
   - ./0003-rating-host-export-includes-everything-compila-shows.md
   - ./0005-xls-fields-grouped-by-type.md
   - ../../../Xot/docs/adr/0044-getxlsfields-mixed-contract.md
-  - ../../../Xot/docs/adr/0045-xls-multi-sheet-by-column.md
+  - ../../../Xot/docs/adr/0077-xls-multi-sheet-by-column.md
   - ../../../IndennitaResponsabilita/docs/adr/0001-xls-export-includes-compila-evaluations.md
   - ../stories/0105-xls-one-sheet-per-worker-type.story.md
   - ../../../../../docs/wiki/memories/xls-one-sheet-per-worker-type.md

@@ -9,7 +9,7 @@ related:
   - ../adr/0004-xls-one-sheet-per-worker-type.md
   - ../adr/0003-rating-host-export-includes-everything-compila-shows.md
   - ../../../Xot/docs/adr/0044-getxlsfields-mixed-contract.md
-  - ../../../Xot/docs/adr/0045-xls-multi-sheet-by-column.md
+  - ../../../Xot/docs/adr/0077-xls-multi-sheet-by-column.md
 ---
 
 # Un foglio per type

@@ -91,7 +91,7 @@ Scelto **un foglio per type**. Implementato in Xot, generico per ogni lista STI:
 - `CollectionExport::valueAt()` (path alternativi) **rimosso**: con un foglio per type non
   serve fondere colonne.
 - Test: `Xot/tests/Unit/Actions/Export/ExportXlsSheetsByCollectionTest.php`.
-- ADR: `Xot/docs/adr/0045-xls-multi-sheet-by-column.md` (scritto dall'agente Cursor,
+- ADR: `Xot/docs/adr/0077-xls-multi-sheet-by-column.md` (scritto dall'agente Cursor,
   allineato al codice). Prefisso tolto e colonna `type`: story 0104 (altra sessione).
 
 ## Verifica

@@ -14,11 +14,11 @@ Un contratto descrive un'operazione di Rating che tocca valutazioni (dati person
 Standard: [contract-authoring-standard](../../../Xot/docs/contracts/contract-authoring-standard.md); governance: [ADR 0012](../../../Xot/docs/adr/0012-behavioral-contract-governance.md); regola: [action-behavioral-contract](../../../Xot/docs/rules/action-behavioral-contract.md).
 
 Leggili prima di toccare le Action di aggregazione, la scrittura dei voti nel trait `HasRatingsTrait` o la convenzione `user_id` nullo = opzione dell'[ADR 0002](../adr/0002-rating-morph-options-and-votes-same-pivot.md).
-Provare una promessa: `cd laravel && vendor/bin/pest Modules/Rating/tests --group=<ID>`. Registro dei file: [index.md](index.md), inventario: [INDEX.md](INDEX.md).
+Provare una promessa: `cd laravel && vendor/bin/pest Modules/Rating/tests --group=<ID>`. Registro dei file: index.md, inventario: [INDEX.md](INDEX.md).
 
 ## Formato
 
-Per le Action: frontmatter `type: contract` e `action: "Modules\\Rating\\Actions\\..."`, sezioni `## Input`, `## Output`, `## Invarianti`, `## Effetti collaterali`, `## Errori`, `## Non fa`. Per la policy: `type: policy-contract` e `contract: <FQCN>` (standard, sezione «Contratti non-Action»). Invarianti con ID `RATING-<AREA>-INV-<N>` e test Pest con `->group('<ID>')`. Registro: [INDEX.md](index.md).
+Per le Action: frontmatter `type: contract` e `action: "Modules\\Rating\\Actions\\..."`, sezioni `## Input`, `## Output`, `## Invarianti`, `## Effetti collaterali`, `## Errori`, `## Non fa`. Per la policy: `type: policy-contract` e `contract: <FQCN>` (standard, sezione «Contratti non-Action»). Invarianti con ID `RATING-<AREA>-INV-<N>` e test Pest con `->group('<ID>')`. Registro: INDEX.md.
 
 I contratti di **module_rating_fila5** restano accanto alle Action, interfacce o superfici di questo package; root e Xot definiscono lo standard, non copiano le promesse. Un contratto comportamentale esplicita **Input, Output, Invarianti, Effetti collaterali, Errori, Non fa**; ogni ID di invariante punta a un group Pest effettivo oppure segnala `non dimostrata`. Se esiste la classe, il docblock deve rimandare al file con `@contract` e `@see`; per temi senza classi PHP non inventare Action/contratti.
 
