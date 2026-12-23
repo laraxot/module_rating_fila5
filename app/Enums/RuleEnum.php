@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace Modules\Rating\Enums;
 
+use Filament\Support\Contracts\HasColor;
+use Filament\Support\Contracts\HasIcon;
 use Filament\Support\Contracts\HasLabel;
 use Modules\Xot\Traits\EnumTrait;
 
@@ -23,7 +25,7 @@ use Modules\Xot\Traits\EnumTrait;
  *
  * @see Modules/IndennitaResponsabilita/docs/stories/0081-ruleenum-zerosix-zerofour-per-art-17.story.md
  */
-enum RuleEnum: string implements HasLabel
+enum RuleEnum: string implements HasColor, HasIcon, HasLabel
 {
     use EnumTrait;
 
