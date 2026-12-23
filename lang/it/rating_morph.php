@@ -48,43 +48,43 @@ return [
             'message' => 'Seleziona tutti gli elementi disponibili',
         ],
         'id' => [
-            'label' => 'id',
+            'label' => 'ID',
         ],
         'rating_id' => [
-            'label' => 'rating_id',
+            'label' => 'Rating id',
         ],
         'model_type' => [
-            'label' => 'model_type',
+            'label' => 'Tipo di modello',
         ],
         'model_id' => [
-            'label' => 'model_id',
+            'label' => 'ID modello',
         ],
         'user_id' => [
-            'label' => 'user_id',
+            'label' => 'Utente',
         ],
         'value' => [
-            'label' => 'value',
+            'label' => 'Valore',
         ],
         'note' => [
-            'label' => 'note',
+            'label' => 'Nota',
         ],
         'is_winner' => [
-            'label' => 'is_winner',
+            'label' => 'Vincente',
         ],
         'reward' => [
-            'label' => 'reward',
+            'label' => 'Premio',
         ],
         'created_at' => [
-            'label' => 'created_at',
+            'label' => 'Creato il',
         ],
         'rating' => [
-            'label' => 'rating',
+            'label' => 'Valutazione',
         ],
         'ratingable_type' => [
-            'label' => 'ratingable_type',
+            'label' => 'Ratingable type',
         ],
         'ratingable_id' => [
-            'label' => 'ratingable_id',
+            'label' => 'Ratingable id',
         ],
     ],
     'actions' => [
@@ -128,7 +128,7 @@ return [
                 'error' => 'Errore durante l\'eliminazione',
             ],
             'icon' => 'delete',
-            'tooltip' => 'delete',
+            'tooltip' => 'Elimina',
         ],
         'edit' => [
             'label' => 'Modifica',
@@ -138,7 +138,7 @@ return [
                 'error' => 'Errore durante il salvataggio',
             ],
             'icon' => 'edit',
-            'tooltip' => 'edit',
+            'tooltip' => 'Modifica',
         ],
         'create' => [
             'label' => 'Crea',
@@ -148,51 +148,65 @@ return [
                 'error' => 'Errore durante la creazione',
             ],
             'icon' => 'create',
-            'tooltip' => 'create',
+            'tooltip' => 'Crea',
         ],
         'logout' => [
-            'tooltip' => 'logout',
+            'tooltip' => 'Esci',
             'icon' => 'logout',
+            'label' => 'Esci',
         ],
         'view' => [
-            'label' => 'view',
+            'label' => 'Visualizza',
             'icon' => 'view',
-            'tooltip' => 'view',
+            'tooltip' => 'Visualizza',
         ],
         'layout' => [
-            'label' => 'layout',
+            'label' => 'Layout',
             'icon' => 'layout',
-            'tooltip' => 'layout',
+            'tooltip' => '',
         ],
         'applyFilters' => [
-            'label' => 'applyFilters',
+            'label' => 'Applica filtri',
             'icon' => 'applyFilters',
-            'tooltip' => 'applyFilters',
+            'tooltip' => 'Applica filtri',
         ],
         'openFilters' => [
-            'label' => 'openFilters',
+            'label' => 'Filtri',
             'icon' => 'openFilters',
-            'tooltip' => 'openFilters',
+            'tooltip' => 'Filtri',
         ],
         'resetFilters' => [
-            'label' => 'resetFilters',
+            'label' => 'Azzera filtri',
             'icon' => 'resetFilters',
-            'tooltip' => 'resetFilters',
+            'tooltip' => 'Azzera filtri',
         ],
         'applyTableColumnManager' => [
-            'label' => 'applyTableColumnManager',
+            'label' => 'Applica colonne',
             'icon' => 'applyTableColumnManager',
-            'tooltip' => 'applyTableColumnManager',
+            'tooltip' => 'Applica colonne',
         ],
         'openColumnManager' => [
-            'label' => 'openColumnManager',
+            'label' => 'Scegli colonne',
             'icon' => 'openColumnManager',
-            'tooltip' => 'openColumnManager',
+            'tooltip' => 'Scegli colonne',
         ],
         'resetColumnManager' => [
-            'label' => 'resetColumnManager',
+            'label' => 'Ripristina colonne',
             'icon' => 'resetColumnManager',
-            'tooltip' => 'resetColumnManager',
+            'tooltip' => 'Ripristina colonne',
+        ],
+        'reorderRecords' => [
+            'label' => 'Riordina',
+        ],
+        'profile' => [
+            'label' => 'Profilo',
+        ],
+        'createAnother' => [
+            'label' => 'Crea e aggiungi un altro',
+        ],
+        'cancel' => [
+            'label' => 'Annulla',
         ],
     ],
+    'label' => 'rating morph',
 ];

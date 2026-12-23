@@ -10,6 +10,7 @@ use Filament\Tables\Table;
 use Mockery\MockInterface;
 use Modules\Rating\Filament\RelationManagers\RatingsRelationManager;
 use Modules\Rating\Filament\Resources\HasRatingResource\RelationManagers\RatingsRelationManager as HasRatingRatingsRelationManager;
+use Modules\Rating\Tests\Fixtures\RatingsHostStub;
 use Modules\Rating\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 
@@ -24,6 +25,10 @@ afterEach(function (): void {
  */
 function ratingRelationManagerColumnNames(RatingsRelationManager|HasRatingRatingsRelationManager $manager): array
 {
+    // un relation manager vive sempre dentro il record proprietario: senza, la tabella non sa che modello mostra
+    require_once __DIR__.'/../Fixtures/RatingsHostStub.php';
+    $manager->ownerRecord = new RatingsHostStub;
+
     /** @var HasTable&MockInterface $livewire */
     $livewire = \Mockery::mock(HasTable::class);
 
@@ -36,7 +41,7 @@ function ratingRelationManagerColumnNames(RatingsRelationManager|HasRatingRating
 }
 
 test('RatingsRelationManager dichiara colonne pivot e azioni CRUD', function (): void {
-    $manager = new RatingsRelationManager();
+    $manager = new RatingsRelationManager;
 
     Assert::assertSame('ratings', $manager::getRelationshipName());
 
@@ -49,7 +54,7 @@ test('RatingsRelationManager dichiara colonne pivot e azioni CRUD', function ():
 });
 
 test('HasRatingResource RatingsRelationManager allinea lo schema tabella', function (): void {
-    $manager = new HasRatingRatingsRelationManager();
+    $manager = new HasRatingRatingsRelationManager;
 
     Assert::assertSame('ratings', $manager::getRelationshipName());
 

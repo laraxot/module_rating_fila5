@@ -144,7 +144,7 @@ sarebbe rosso a vuoto, uno che asserisce quello che c'è si accorge del cambiame
 
 | Classe | Stato |
 |--------|-------|
-| `Filament/Resources/RatingMorphResource/Schemas/RatingMorphForm` | `getFormSchema()` ritorna `[]`, quindi il create/edit di `RatingMorphResource` non renderizza campi: mentre `RatingMorphInfolist`, della stessa resource, ne dichiara otto |
+| `Filament/Resources/RatingMorphResource/Schemas/RatingMorphForm` | **colmata**: ora dichiara i campi della pivot (rating, valore, nota…); il test lo verifica (issue #254) |
 | `View/Components/Dashboard/Item` | `render()` ritorna la stringa vuota: componente registrato, nessuna view |
 
 ## Cosa non è testabile a unit

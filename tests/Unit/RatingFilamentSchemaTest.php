@@ -9,11 +9,9 @@ use Filament\Tables\Columns\Column;
 use Modules\Rating\Filament\Resources\RatingMorphResource\Schemas\RatingMorphForm;
 use Modules\Rating\Filament\Resources\RatingMorphResource\Schemas\RatingMorphInfolist;
 use Modules\Rating\Filament\Resources\RatingMorphResource\Tables\RatingMorphsTable;
-use Modules\Rating\Filament\Resources\RatingMorphResource\Tables\RatingMorphTable;
 use Modules\Rating\Filament\Resources\RatingResource\Schemas\RatingForm;
 use Modules\Rating\Filament\Resources\RatingResource\Schemas\RatingInfolist;
 use Modules\Rating\Filament\Resources\RatingResource\Tables\RatingsTable;
-use Modules\Rating\Filament\Resources\RatingResource\Tables\RatingTable;
 use Modules\Rating\Tests\TestCase;
 use Modules\Xot\Filament\Resources\Tables\XotBaseResourceTable;
 use PHPUnit\Framework\Assert;
@@ -25,7 +23,7 @@ uses(TestCase::class);
  * campo e sostituisce la label esplicita. Un array a chiavi numeriche è una regressione,
  * non uno stile diverso.
  *
- * @param array<array-key, mixed> $schema
+ * @param  array<array-key, mixed>  $schema
  */
 function ratingAssertKeyedSchema(array $schema, string $tipo): void
 {
@@ -41,13 +39,11 @@ test('le tabelle espongono colonne indicizzate per campo', function (): void {
     /** @var list<class-string<XotBaseResourceTable>> $classi */
     $classi = [
         RatingsTable::class,
-        RatingTable::class,
         RatingMorphsTable::class,
-        RatingMorphTable::class,
     ];
 
     foreach ($classi as $classe) {
-        $tabella = new $classe();
+        $tabella = new $classe;
         $colonne = $tabella->getTableColumns();
 
         ratingAssertKeyedSchema($colonne, $classe);
@@ -59,13 +55,11 @@ test('le tabelle dichiarano filtri e azioni senza esplodere', function (): void 
     /** @var list<class-string<XotBaseResourceTable>> $classi */
     $classi = [
         RatingsTable::class,
-        RatingTable::class,
         RatingMorphsTable::class,
-        RatingMorphTable::class,
     ];
 
     foreach ($classi as $classe) {
-        $tabella = new $classe();
+        $tabella = new $classe;
         $actionsMethod = new \ReflectionMethod($tabella, 'getTableActions');
 
         Assert::assertIsArray($tabella->getTableFilters());
@@ -77,37 +71,28 @@ test('le tabelle dichiarano filtri e azioni senza esplodere', function (): void 
 test('RatingsTable copre i campi anagrafici del rating', function (): void {
     Assert::assertSame(
         ['id', 'title', 'slug', 'rule', 'is_disabled', 'is_readonly', 'order_column', 'created_at', 'updated_at'],
-        array_keys((new RatingsTable())->getTableColumns()),
+        array_keys((new RatingsTable)->getTableColumns()),
     );
 });
 
 test('i form espongono uno schema indicizzato per campo', function (): void {
-    // @phpstan-ignore-next-line
-    $schema = RatingForm::getFormSchema();
+    $schema = app(RatingForm::class)->getFormSchema();
 
     ratingAssertKeyedSchema($schema, RatingForm::class);
     Assert::assertContainsOnlyInstancesOf(SchemaComponent::class, $schema);
 });
 
-test('RatingMorphForm è ancora uno stub vuoto', function (): void {
-    // Contratto reale, non desiderato: `getFormSchema()` ritorna `[]` e il create/edit di
-    // RatingMorphResource non renderizza alcun campo, mentre l'infolist della stessa
-    // resource ne dichiara otto. È una lacuna aperta, segnalata in
-    // docs/testing-and-coverage.md: quando verrà colmata, questo test va aggiornato
-    // spostando la classe nel dataset qui sopra.
-    // @phpstan-ignore-next-line
-    Assert::assertSame([], RatingMorphForm::getFormSchema());
+test('RatingMorphForm dichiara i campi della pivot (la lacuna del vecchio stub vuoto e\' colmata)', function (): void {
+    $schema = app(RatingMorphForm::class)->getFormSchema();
+
+    Assert::assertNotSame([], $schema);
+    ratingAssertKeyedSchema($schema, RatingMorphForm::class);
 });
 
 test('gli infolist espongono uno schema indicizzato per campo', function (): void {
-    /** @var list<class-string> $classi */
-    $classi = [
-        RatingInfolist::class,
-        RatingMorphInfolist::class,
-    ];
-
-    foreach ($classi as $classe) {
-        $schema = $classe::getInfolistSchema();
+    foreach ([app(RatingInfolist::class), app(RatingMorphInfolist::class)] as $infolist) {
+        $classe = $infolist::class;
+        $schema = $infolist->getInfolistSchema();
         Assert::assertIsArray($schema);
         ratingAssertKeyedSchema($schema, $classe);
     }
@@ -115,21 +100,14 @@ test('gli infolist espongono uno schema indicizzato per campo', function (): voi
 
 test('il form del rating dichiara i campi attesi', function (): void {
     Assert::assertSame(
-        ['title', 'color', 'rule', 'flags', 'txt'],
-        // @phpstan-ignore-next-line
-        array_keys(RatingForm::getFormSchema()),
+        ['title', 'color', 'rule', 'parent_id', 'flags', 'txt'],
+        array_keys(app(RatingForm::class)->getFormSchema()),
     );
 });
 
 test('i form usano una sola colonna e nessuno step wizard', function (): void {
-    /** @var list<class-string> $classi */
-    $classi = [
-        RatingForm::class,
-        RatingMorphForm::class,
-    ];
-
-    foreach ($classi as $classe) {
-        Assert::assertSame(1, $classe::getFormColumns());
-        Assert::assertSame([], $classe::getSteps());
+    foreach ([app(RatingForm::class), app(RatingMorphForm::class)] as $form) {
+        Assert::assertSame(1, $form->getFormColumns());
+        Assert::assertSame([], $form->getSteps());
     }
 });

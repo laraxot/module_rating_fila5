@@ -238,6 +238,7 @@ describe('HasRatingsTrait relazioni e sync', function (): void {
         /** @var MorphToMany<Rating, RatingsHostStub, MorphPivot, 'pivot'>&Mockery\MockInterface $relation */
         $relation = Mockery::mock(MorphToMany::class);
         $relation->shouldNotReceive('sync');
+        $relation->shouldNotReceive('syncWithoutDetaching');
 
         $host = new RatingsHostStub;
         $host->forcedMorph = $relation;
@@ -284,11 +285,14 @@ describe('HasRatingsTrait relazioni e sync', function (): void {
 
         /** @var MorphToMany<Rating, RatingsHostStub, MorphPivot, 'pivot'>&Mockery\MockInterface $relation */
         $relation = Mockery::mock(MorphToMany::class);
-        $relation->shouldReceive('sync')->once()->with([$rating->id])->andReturn([
+        // syncWithoutDetaching: aggiunge solo le associazioni mancanti, senza staccare le righe legacy (FQCN)
+        $relation->shouldReceive('syncWithoutDetaching')->once()->with([$rating->id])->andReturn([
             'attached' => [$rating->id],
             'detached' => [],
             'updated' => [],
         ]);
+        // dopo la scrittura le relazioni caricate vengono dimenticate e `ratings` si rilegge
+        $relation->shouldReceive('getResults')->andReturn(new \Illuminate\Database\Eloquent\Collection([$rating]));
 
         $host = new RatingsHostStub;
         $host->forcedMorph = $relation;

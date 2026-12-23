@@ -5,18 +5,66 @@ declare(strict_types=1);
 return [
     'fields' => [
         'extra_attributes' => [
-            'type' => ['label' => 'extra_attributes.type', 'placeholder' => 'extra_attributes.type', 'helper_text' => 'extra_attributes.type', 'description' => 'extra_attributes.type'],
-            'anno' => ['label' => 'extra_attributes.anno', 'placeholder' => 'extra_attributes.anno', 'helper_text' => 'extra_attributes.anno', 'description' => 'extra_attributes.anno'],
+            'type' => [
+                'label' => 'extra_attributes.type',
+                'placeholder' => 'extra_attributes.type',
+                'helper_text' => 'extra_attributes.type',
+                'description' => 'extra_attributes.type',
+            ],
+            'anno' => [
+                'label' => 'extra_attributes.anno',
+                'placeholder' => 'extra_attributes.anno',
+                'helper_text' => 'extra_attributes.anno',
+                'description' => 'extra_attributes.anno',
+            ],
         ],
-        'title' => ['label' => 'title', 'placeholder' => 'title', 'helper_text' => '', 'description' => 'title'],
-        'color' => ['label' => 'color', 'placeholder' => 'color', 'helper_text' => '', 'description' => 'color'],
-        'rule' => ['label' => 'rule', 'placeholder' => 'rule', 'helper_text' => '', 'description' => 'rule'],
-        'is_disabled' => ['label' => 'is_disabled', 'placeholder' => 'is_disabled', 'helper_text' => '', 'description' => 'is_disabled'],
-        'is_readonly' => ['label' => 'is_readonly', 'placeholder' => 'is_readonly', 'helper_text' => '', 'description' => 'is_readonly'],
-        'txt' => ['label' => 'txt', 'placeholder' => 'txt', 'helper_text' => '', 'description' => 'txt'],
-        'parent_id' => ['label' => 'parent_id', 'placeholder' => 'parent_id', 'helper_text' => '', 'description' => 'parent_id'],
+        'title' => [
+            'label' => 'Titolo',
+            'placeholder' => '',
+            'helper_text' => '',
+            'description' => '',
+        ],
+        'color' => [
+            'label' => 'Colore',
+            'placeholder' => '',
+            'helper_text' => '',
+            'description' => '',
+        ],
+        'rule' => [
+            'label' => 'Regola',
+            'placeholder' => '',
+            'helper_text' => '',
+            'description' => '',
+        ],
+        'is_disabled' => [
+            'label' => 'Disattivato',
+            'placeholder' => '',
+            'helper_text' => '',
+            'description' => '',
+        ],
+        'is_readonly' => [
+            'label' => 'Is readonly',
+            'placeholder' => '',
+            'helper_text' => '',
+            'description' => '',
+        ],
+        'txt' => [
+            'label' => 'Txt',
+            'placeholder' => '',
+            'helper_text' => '',
+            'description' => '',
+        ],
+        'parent_id' => [
+            'label' => 'Voce superiore',
+            'placeholder' => '',
+            'helper_text' => '',
+            'description' => '',
+        ],
     ],
     'sections' => [
-        'empty' => ['label' => 'empty', 'heading' => 'empty'],
+        'empty' => [
+            'label' => 'Empty',
+            'heading' => 'empty',
+        ],
     ],
 ];

@@ -7,7 +7,6 @@ use Modules\Rating\Filament\Resources\RatingResource\Pages\ListRatings;
 use Modules\Rating\Filament\Resources\RatingResource\Tables\RatingsTable;
 use Modules\Rating\Tests\TestCase;
 use PHPUnit\Framework\Assert;
-use ReflectionMethod;
 
 uses(TestCase::class);
 
@@ -18,7 +17,7 @@ uses(TestCase::class);
 test('page no longer owns the column set', function (): void {
     // Le colonne sono state spostate nelle classi sotto Tables/: qui resta solo
     // l'ereditarieta' da XotBaseListRecords, che non ne dichiara nessuna.
-    $page = new ListRatings();
+    $page = new ListRatings;
     $method = new ReflectionMethod(BaseListRatings::class, 'getTableColumns');
     /** @var array<string, mixed> $columns */
     $columns = $method->invoke($page);
@@ -27,7 +26,7 @@ test('page no longer owns the column set', function (): void {
 });
 
 test('the column set lives in RatingsTable', function (): void {
-    $columns = (new RatingsTable())->getTableColumns();
+    $columns = (new RatingsTable)->getTableColumns();
 
     Assert::assertSame([
         'id',
@@ -42,29 +41,21 @@ test('the column set lives in RatingsTable', function (): void {
     ], array_keys($columns));
 });
 
-test('defines default empty filters and header actions', function (): void {
-    $page = new ListRatings();
-    $filtersMethod = new ReflectionMethod($page, 'getTableFilters');
-    $headerMethod = new ReflectionMethod($page, 'getTableHeaderActions');
-
-    /** @var array<string, mixed> $filters */
-    $filters = $filtersMethod->invoke($page);
+test('the list page offers create; the table class has no default filters', function (): void {
+    // filtri, azioni e colonne stanno in RatingsTable (la pagina elenco li delega); la pagina ha solo «Nuovo»
+    $headerMethod = new ReflectionMethod(ListRatings::class, 'getHeaderActions');
     /** @var array<string, mixed> $headerActions */
-    $headerActions = $headerMethod->invoke($page);
+    $headerActions = $headerMethod->invoke(new ListRatings);
 
-    Assert::assertSame([], $filters);
-    Assert::assertNotEmpty($headerActions);
+    Assert::assertSame([], (new RatingsTable)->getTableFilters());
+    Assert::assertArrayHasKey('create', $headerActions);
 });
 
-test('defines view edit delete actions and bulk delete', function (): void {
-    $page = new ListRatings();
-    $actionsMethod = new ReflectionMethod($page, 'getTableActions');
-    $bulkMethod = new ReflectionMethod($page, 'getTableBulkActions');
+test('RatingsTable defines view edit delete actions and bulk delete', function (): void {
+    $table = new RatingsTable;
 
-    /** @var array<string, mixed> $actions */
-    $actions = $actionsMethod->invoke($page);
-    /** @var array<string, mixed> $bulk */
-    $bulk = $bulkMethod->invoke($page);
+    $actions = $table->getTableActions();
+    $bulk = $table->getTableBulkActions();
 
     Assert::assertArrayHasKey('view', $actions);
     Assert::assertArrayHasKey('edit', $actions);

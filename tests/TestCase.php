@@ -59,12 +59,23 @@ abstract class TestCase extends XotBaseTestCase
         $connections = config('database.connections', []);
 
         foreach (array_keys($connections) as $connection) {
-            if ('sqlite' !== config("database.connections.{$connection}.driver")) {
+            if (config("database.connections.{$connection}.driver") !== 'sqlite') {
                 continue;
             }
 
             $this->app['config']->set("database.connections.{$connection}.database", $database);
             DB::purge($connection);
         }
+    }
+
+    /**
+     * Il trait DatabaseTransactions ridefinisce connectionsToTransact() e nasconderebbe quello di XotBaseTestCase
+     * (connessioni non configurate saltate, una transazione per connessione fisica).
+     *
+     * @return array<int, string|null>
+     */
+    protected function connectionsToTransact()
+    {
+        return parent::connectionsToTransact();
     }
 }

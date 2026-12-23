@@ -4,9 +4,29 @@ declare(strict_types=1);
 
 return [
     'fields' => [
-        'rating_id' => ['label' => 'rating_id', 'placeholder' => 'rating_id', 'helper_text' => '', 'description' => 'rating_id'],
-        'value' => ['label' => 'value', 'placeholder' => 'value', 'helper_text' => '', 'description' => 'value'],
-        'percentage' => ['label' => 'percentage', 'placeholder' => 'percentage', 'helper_text' => '', 'description' => 'percentage'],
-        'note' => ['label' => 'note', 'placeholder' => 'note', 'helper_text' => '', 'description' => 'note'],
+        'rating_id' => [
+            'label' => 'Rating id',
+            'placeholder' => '',
+            'helper_text' => '',
+            'description' => '',
+        ],
+        'value' => [
+            'label' => 'Valore',
+            'placeholder' => '',
+            'helper_text' => '',
+            'description' => '',
+        ],
+        'percentage' => [
+            'label' => 'Percentage',
+            'placeholder' => '',
+            'helper_text' => '',
+            'description' => '',
+        ],
+        'note' => [
+            'label' => 'Nota',
+            'placeholder' => '',
+            'helper_text' => '',
+            'description' => '',
+        ],
     ],
 ];
